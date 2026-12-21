@@ -1,0 +1,15 @@
+Twitchphobe
+Copyright 2026 Marek-Codex (Plexus Forge)
+
+Licensed under the Apache License, Version 2.0 (the "License"). You may use,
+fork, modify, and redistribute this project under the terms of the License,
+provided you keep this NOTICE attached per Section 4.
+
+Acknowledgments:
+The client-side HLS VOD playlist-synthesis approach builds on prior art from
+besuper/TwitchNoSub (Apache-2.0).
+
+Twitchphobe is an independent, zero-dependency reimplementation with no vendored
+player files, no remote script imports, and no backend.
+
+Support (entirely optional): https://ko-fi.com/marekcodex
