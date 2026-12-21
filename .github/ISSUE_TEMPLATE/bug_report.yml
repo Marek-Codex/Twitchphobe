@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a sub-only VOD that failed to load or play
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & version
+      placeholder: e.g. Brave 138, Firefox 134, Chrome 138
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Install method
+      options:
+        - Extension (drag-drop / unpacked zip)
+        - Firefox (.xpi)
+        - Userscript (Tampermonkey)
+        - Userscript (Violentmonkey)
+        - Userscript (ScriptCat)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Twitchphobe version
+      placeholder: e.g. 2.0.0
+    validations:
+      required: true
+  - type: input
+    id: vod
+    attributes:
+      label: VOD URL (optional)
+      placeholder: https://www.twitch.tv/videos/...
+  - type: textarea
+    id: logs
+    attributes:
+      label: DevTools Console output
+      description: Open F12 → Console, filter for "Twitchphobe", and paste any lines or red errors.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      placeholder: Describe whether it spun forever, threw a Twitch error code, or played without sound.
+    validations:
+      required: true
